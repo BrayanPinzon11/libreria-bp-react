@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Logo Libreria BP">
+  <title>Logo Libreria BP</title>
+  <desc>Logo monograma "BP" en tonos verde oscuro, blanco y negro, con estilo sencillo y legible.</desc>
+
+  <!-- Fondo transparente -->
+
+  <rect width="512" height="512" fill="none"/>
+
+  <!-- Libro / tarjeta con esquina redondeada -->
+
+  <rect x="40" y="40" width="400" height="400" rx="32" ry="32" fill="#0b5a3f"/>
+
+  <!-- Lomo o banda izquierda más oscura para efecto libro -->
+
+  <rect x="40" y="32" width="72" height="416" rx="24" ry="24" fill="#083724"/>
+
+  <!-- Sombra sutil abajo -->
+
+  <ellipse cx="256" cy="480" rx="140" ry="18" fill="#000000" opacity="0.12"/>
+
+  <!-- Letras BP en blanco (centradas) -->
+
+<text x="256" y="318" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="190" fill="#ffffff" letter-spacing="-6">BP</text>
+
+  <!-- Contorno negro fino para legibilidad sobre fondos variables -->
+
+<text x="256" y="318" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="190" fill="none" stroke="#000000" stroke-width="6" stroke-opacity="0.12" letter-spacing="-6">BP</text> </svg>
