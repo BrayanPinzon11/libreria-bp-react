@@ -1,0 +1,33 @@
+/* ================================
+   FLEXBOX
+   ================================ */
+   .catalogo {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+  }
+  
+  .catalogo h2 {
+    margin-bottom: 1rem;
+  }
+  
+  .libros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  
+  .libro {
+    flex: 1 1 calc(33% - 1rem);
+    background: #eaeaea;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 5px;
+    transition: transform 0.3s;
+  }
+  
+  .libro label {
+    font-size: 0.8rem;
+    font-family: 'Courier New', Courier, monospace;
+  }

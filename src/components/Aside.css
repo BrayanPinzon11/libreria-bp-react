@@ -1,0 +1,33 @@
+.sidebar {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+.sidebar h2 {
+margin-bottom: 1rem;
+}
+
+.sidebar ul {
+list-style: none;
+}
+
+.sidebar li {
+margin-bottom: 0.5rem;
+}
+
+.sidebar button {
+width: 100%;
+padding: 0.5rem;
+border: none;
+background: #0b584c;
+color: white;
+border-radius: 5px;
+cursor: pointer;
+transition: background 0.3s;
+}
+
+.sidebar button:hover {
+background: #013326;
+}

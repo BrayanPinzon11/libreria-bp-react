@@ -18,42 +18,42 @@ color: black;
     justify-content: center;
     align-items: center;
     margin-bottom: 0.5rem;
-  }
+}
   
-  .imagen img {
-    width: 120px;
-    height: 180px;      /* Altura fija para todas las imágenes */
-    border-radius: 5px;
-    object-fit: cover;  /* Recorta y ajusta la imagen al tamaño fijo */
-    object-position: center;
-    background: #e0e0e0; /* Fondo por si la imagen es más pequeña */
-  }
-  
-  .control {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 1rem;
-    background-color: #f8f9fa;
-    padding: 0;
-  }
-  
-  .control button {
-    color: black;
-    cursor: pointer;
-    border: none;
-    background-color: #f8f9fa;
-    min-width: unset;
-    padding: 0.3em 0.7em;
-    font-size: 1rem;
-    line-height: 1;
-    height: auto;
-    align-items: center;
-    display: flex;
-    justify-content: center;
-  }
+.imagen img {
+  width: 120px;
+  height: 180px;      /* Altura fija para todas las imágenes */
+  border-radius: 5px;
+  object-fit: cover;  /* Recorta y ajusta la imagen al tamaño fijo */
+  object-position: center;
+  background: #e0e0e0; /* Fondo por si la imagen es más pequeña */
+}
 
-  .mas:hover, .menos:hover, .agregar:hover {
-    background-color: #d6ccad;
-    border-radius: 5px;
-  }
+.control {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  background-color: #f8f9fa;
+  padding: 0;
+}
+
+.control button {
+  color: black;
+  cursor: pointer;
+  border: none;
+  background-color: #f8f9fa;
+  min-width: unset;
+  padding: 0.3em 0.7em;
+  font-size: 1rem;
+  line-height: 1;
+  height: auto;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+.mas:hover, .menos:hover, .agregar:hover {
+  background-color: #d6ccad;
+  border-radius: 5px;
+}
